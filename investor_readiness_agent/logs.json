@@ -1,0 +1,98 @@
+[
+    {
+        "timestamp": "2026-03-05T11:16:13.358155",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:16:21.333758",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:18:07.893082",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    }
+]

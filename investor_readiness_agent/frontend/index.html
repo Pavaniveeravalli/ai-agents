@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Investor Readiness Agent</title>
+</head>
+
+<body>
+
+<h2>Investor Readiness Evaluation</h2>
+
+<form id="startupForm">
+
+<input id="startup_name" placeholder="Startup Name" required><br><br>
+<input id="industry" placeholder="Industry" required><br><br>
+<input id="stage" placeholder="Stage" required><br><br>
+<input id="monthly_revenue" type="number" placeholder="Monthly Revenue" required><br><br>
+<input id="users" type="number" placeholder="Users" required><br><br>
+<input id="problem_statement" placeholder="Problem Statement" required><br><br>
+<input id="solution" placeholder="Solution" required><br><br>
+<input id="team_size" type="number" placeholder="Team Size" required><br><br>
+<input id="funding_raised" type="number" placeholder="Funding Raised" required><br><br>
+<input id="target_market" placeholder="Target Market" required><br><br>
+<input id="business_model" placeholder="Business Model" required><br><br>
+
+<button type="submit">Evaluate</button>
+
+</form>
+
+<h3>Result</h3>
+<pre id="result"></pre>
+
+<script>
+
+document.getElementById("startupForm").addEventListener("submit", async function(e){
+
+e.preventDefault(); // page reload stop
+
+// check all fields
+const inputs = document.querySelectorAll("#startupForm input");
+
+for(let input of inputs){
+if(input.value.trim() === ""){
+alert("Please fill all fields before evaluation");
+return;
+}
+}
+
+const data = {
+startup_name: document.getElementById("startup_name").value,
+industry: document.getElementById("industry").value,
+stage: document.getElementById("stage").value,
+monthly_revenue: Number(document.getElementById("monthly_revenue").value),
+users: Number(document.getElementById("users").value),
+problem_statement: document.getElementById("problem_statement").value,
+solution: document.getElementById("solution").value,
+traction: "N/A",
+team_size: Number(document.getElementById("team_size").value),
+funding_raised: Number(document.getElementById("funding_raised").value),
+target_market: document.getElementById("target_market").value,
+business_model: document.getElementById("business_model").value
+};
+
+try{
+
+const response = await fetch("http://127.0.0.1:8000/evaluate",{
+method:"POST",
+headers:{
+"Content-Type":"application/json"
+},
+body:JSON.stringify(data)
+});
+
+const result = await response.json();
+
+document.getElementById("result").textContent =
+JSON.stringify(result,null,2);
+
+}catch(error){
+
+document.getElementById("result").textContent =
+"Error connecting backend";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

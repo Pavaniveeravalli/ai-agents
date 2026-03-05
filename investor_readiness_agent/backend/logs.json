@@ -1,0 +1,2084 @@
+[
+    {
+        "timestamp": "2026-03-02T12:42:49.811589",
+        "input": {
+            "startup_name": "future name",
+            "industry": "edtech",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 10,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "",
+            "team_size": 1,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 10,
+        "output": {
+            "readiness_score": 10,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "future name operates in the edtech sector at idea stage. The startup currently has 10 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 10/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T12:43:40.015767",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 10,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "",
+            "team_size": 1,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 10,
+        "output": {
+            "readiness_score": 10,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 10 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 10/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T12:43:57.035836",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 10,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "",
+            "team_size": 1,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 10,
+        "output": {
+            "readiness_score": 10,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 10 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 10/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T12:45:28.472308",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 10,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "",
+            "team_size": 1,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 10,
+        "output": {
+            "readiness_score": 10,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 10 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 10/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T12:47:04.178794",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 10,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "",
+            "team_size": 1,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 10,
+        "output": {
+            "readiness_score": 10,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 10 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 10/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T12:47:15.020034",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 10,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "",
+            "team_size": 1,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 10,
+        "output": {
+            "readiness_score": 10,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 10 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 10/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T12:54:14.303905",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 10,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 1,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 10,
+        "output": {
+            "readiness_score": 10,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 10 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 10/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T12:58:51.467058",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 10,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 1,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 10,
+        "output": {
+            "readiness_score": 10,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 10 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 10/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:17.523554",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 10,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 10 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:19.908006",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:20.915835",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:21.933347",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:22.784135",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:23.466268",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:24.102170",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:24.899733",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:25.540602",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:27.979031",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:28.338137",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-02T13:33:28.680886",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T09:59:14.950990",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T09:59:52.811588",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:48.887096",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:50.035195",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:50.836528",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:51.567721",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:52.285085",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:52.985348",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:53.684262",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:54.352968",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:54.964754",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:55.529230",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:56.012046",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:05:56.668074",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:06:56.414021",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:06:57.611198",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T10:06:58.894968",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:01:48.108621",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:53:17.539288",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:53:18.643393",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:54:02.382598",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0.0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0.0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:54:03.910883",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:54:04.857692",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:54:14.402621",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:54:15.590220",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:54:19.366056",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:57:13.159888",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:57:14.484373",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:57:15.965950",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T11:57:27.340957",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0.0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0.0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": "AI Growth Labs operates in the  sector at  stage. The startup currently has 0 users and revenue of 0.0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:00:28.309390",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": "AI Growth Labs operates in the  sector at  stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:02:15.112512",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0,
+            "users": 5,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 5 users and revenue of 0. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:02:16.480305",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:02:18.761648",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:02:19.906728",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:02:21.295724",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:06:54.583209",
+        "input": {
+            "startup_name": "defd",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": "defd operates in the  sector at  stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:07:06.753386",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "idea",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 10,
+        "output": {
+            "readiness_score": 10,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team",
+                "Build MVP and validate product-market fit"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency",
+                "Unvalidated product concept"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at idea stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 10/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:07:56.884959",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": "AI Growth Labs operates in the  sector at  stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:07:58.142237",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:08:00.183401",
+        "input": {
+            "startup_name": "",
+            "industry": "",
+            "stage": "",
+            "monthly_revenue": 0,
+            "users": 0,
+            "problem_statement": "",
+            "solution": "",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 0,
+            "target_market": "",
+            "business_model": ""
+        },
+        "base_score": 0,
+        "output": {
+            "readiness_score": 0,
+            "checklist": [
+                "Start generating consistent revenue",
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "No revenue validation",
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": " operates in the  sector at  stage. The startup currently has 0 users and revenue of 0. Based on current traction and team strength, investor readiness score is 0/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:10:58.669628",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "efnew",
+            "monthly_revenue": 7,
+            "users": 8,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at efnew stage. The startup currently has 8 users and revenue of 7. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:20:28.483865",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "efnew",
+            "monthly_revenue": 7,
+            "users": 8,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at efnew stage. The startup currently has 8 users and revenue of 7. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:20:36.463475",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "efnew",
+            "monthly_revenue": 7,
+            "users": 8,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at efnew stage. The startup currently has 8 users and revenue of 7. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-05T12:20:53.859233",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "saas",
+            "stage": "efnew",
+            "monthly_revenue": 7,
+            "users": 8,
+            "problem_statement": "students lack carrer guidence",
+            "solution": "online ai carrer counselling platform",
+            "traction": "N/A",
+            "team_size": 10,
+            "funding_raised": 0,
+            "target_market": "college students",
+            "business_model": "not finalized"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "AI Growth Labs operates in the saas sector at efnew stage. The startup currently has 8 users and revenue of 7. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    }
+]
