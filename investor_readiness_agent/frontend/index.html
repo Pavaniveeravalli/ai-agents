@@ -1,50 +1,102 @@
 <!DOCTYPE html>
+
 <html>
 
 <head>
 <title>Investor Readiness Agent</title>
+
+<style>
+body{
+font-family: Arial, Helvetica, sans-serif;
+background:#f4f6f8;
+margin:0;
+padding:0;
+}
+
+.container{
+width:600px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin-bottom:12px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#007bff;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+.result-box{
+margin-top:25px;
+padding:20px;
+border-radius:8px;
+background:#f9f9f9;
+}
+
+.score{
+font-size:22px;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+ul{
+padding-left:20px;
+}
+</style>
+
 </head>
 
 <body>
 
+<div class="container">
+
 <h2>Investor Readiness Evaluation</h2>
 
-<form id="startupForm">
+<input id="startup_name" placeholder="Startup Name">
+<input id="industry" placeholder="Industry">
+<input id="stage" placeholder="Stage">
+<input id="monthly_revenue" type="number" placeholder="Monthly Revenue">
+<input id="users" type="number" placeholder="Users">
+<input id="problem_statement" placeholder="Problem Statement">
+<input id="solution" placeholder="Solution">
+<input id="team_size" type="number" placeholder="Team Size">
+<input id="funding_raised" type="number" placeholder="Funding Raised">
+<input id="target_market" placeholder="Target Market">
+<input id="business_model" placeholder="Business Model">
 
-<input id="startup_name" placeholder="Startup Name" required><br><br>
-<input id="industry" placeholder="Industry" required><br><br>
-<input id="stage" placeholder="Stage" required><br><br>
-<input id="monthly_revenue" type="number" placeholder="Monthly Revenue" required><br><br>
-<input id="users" type="number" placeholder="Users" required><br><br>
-<input id="problem_statement" placeholder="Problem Statement" required><br><br>
-<input id="solution" placeholder="Solution" required><br><br>
-<input id="team_size" type="number" placeholder="Team Size" required><br><br>
-<input id="funding_raised" type="number" placeholder="Funding Raised" required><br><br>
-<input id="target_market" placeholder="Target Market" required><br><br>
-<input id="business_model" placeholder="Business Model" required><br><br>
+<button onclick="evaluateStartup()">Evaluate</button>
 
-<button type="submit">Evaluate</button>
+<div id="result" class="result-box"></div>
 
-</form>
-
-<h3>Result</h3>
-<pre id="result"></pre>
+</div>
 
 <script>
 
-document.getElementById("startupForm").addEventListener("submit", async function(e){
-
-e.preventDefault(); // page reload stop
-
-// check all fields
-const inputs = document.querySelectorAll("#startupForm input");
-
-for(let input of inputs){
-if(input.value.trim() === ""){
-alert("Please fill all fields before evaluation");
-return;
-}
-}
+async function evaluateStartup(){
 
 const data = {
 startup_name: document.getElementById("startup_name").value,
@@ -54,7 +106,7 @@ monthly_revenue: Number(document.getElementById("monthly_revenue").value),
 users: Number(document.getElementById("users").value),
 problem_statement: document.getElementById("problem_statement").value,
 solution: document.getElementById("solution").value,
-traction: "N/A",
+traction:"N/A",
 team_size: Number(document.getElementById("team_size").value),
 funding_raised: Number(document.getElementById("funding_raised").value),
 target_market: document.getElementById("target_market").value,
@@ -65,25 +117,42 @@ try{
 
 const response = await fetch("http://127.0.0.1:8000/evaluate",{
 method:"POST",
-headers:{
-"Content-Type":"application/json"
-},
+headers:{"Content-Type":"application/json"},
 body:JSON.stringify(data)
 });
 
 const result = await response.json();
 
-document.getElementById("result").textContent =
-JSON.stringify(result,null,2);
+document.getElementById("result").innerHTML = `
 
-}catch(error){
+<div class="score">
+Investor Readiness Score: ${result.readiness_score} / 100
+</div>
 
-document.getElementById("result").textContent =
-"Error connecting backend";
+<h4>Checklist</h4>
+<ul>
+${result.checklist.map(item => `<li>${item}</li>`).join("")}
+</ul>
+
+<h4>Key Risks</h4>
+<ul>
+${result.key_risks.map(item => `<li>${item}</li>`).join("")}
+</ul>
+
+<h4>Investor Summary</h4>
+<p>${result.investor_summary}</p>
+
+`;
+
+}
+catch(error){
+
+document.getElementById("result").innerHTML =
+"<p>Backend connection error</p>";
 
 }
 
-});
+}
 
 </script>
 

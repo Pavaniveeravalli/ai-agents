@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Deck & Story Agent</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f0f2f5;
+text-align:center;
+}
+
+.container{
+width:500px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#4CAF50;
+color:white;
+padding:10px;
+border:none;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Deck & Story Agent (Pitch Doctor)</h1>
+
+<div class="container">
+
+<input id="startup" placeholder="Startup Name">
+
+<input id="industry" placeholder="Industry">
+
+<input id="stage" placeholder="Stage">
+
+<textarea id="problem" placeholder="Problem"></textarea>
+
+<textarea id="solution" placeholder="Solution"></textarea>
+
+<button onclick="analyze()">Analyze Pitch</button>
+
+<div id="output"></div>
+
+</div>
+
+<script>
+
+async function analyze(){
+
+const response = await fetch("http://127.0.0.1:8000/analyze",{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify({
+
+startup_name:document.getElementById("startup").value,
+industry:document.getElementById("industry").value,
+stage:document.getElementById("stage").value,
+problem:document.getElementById("problem").value,
+solution:document.getElementById("solution").value
+
+})
+
+})
+
+const data = await response.json()
+
+document.getElementById("output").innerHTML =
+
+"<h3>Analysis Result</h3>" +
+
+"<p>Problem Score: "+data.problem_score+"</p>" +
+
+"<p>Solution Score: "+data.solution_score+"</p>" +
+
+"<p>Missing Elements: "+data.missing_elements+"</p>" +
+
+"<p>Suggestions: "+data.suggestions+"</p>"
+
+}
+
+</script>
+
+</body>
+
+</html>

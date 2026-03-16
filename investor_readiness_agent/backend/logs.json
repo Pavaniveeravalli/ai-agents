@@ -2080,5 +2080,447 @@
             ],
             "investor_summary": "AI Growth Labs operates in the saas sector at efnew stage. The startup currently has 8 users and revenue of 7. Based on current traction and team strength, investor readiness score is 25/100."
         }
+    },
+    {
+        "timestamp": "2026-03-13T11:59:09.657766",
+        "input": {
+            "startup_name": "Healthier",
+            "industry": "HealthTech",
+            "stage": "seed",
+            "monthly_revenue": 45,
+            "users": 1,
+            "problem_statement": "trhgt",
+            "solution": "okp",
+            "traction": "N/A",
+            "team_size": 5,
+            "funding_raised": 455,
+            "target_market": "ferfr",
+            "business_model": "efrr"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "Healthier operates in the HealthTech sector at seed stage. The startup currently has 1 users and revenue of 45. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:02:27.923841",
+        "input": {
+            "startup_name": "AI Growth Labs",
+            "industry": "SaaS",
+            "stage": "Early",
+            "monthly_revenue": 500,
+            "users": 20,
+            "problem_statement": "Small startups struggle to track customer engagement effectively.",
+            "solution": "An AI-powered analytics platform that provides real-time customer insights.",
+            "traction": "N/A",
+            "team_size": 3,
+            "funding_raised": 0,
+            "target_market": "Early stage SaaS startups",
+            "business_model": "Subscription based SaaS"
+        },
+        "base_score": 25,
+        "output": {
+            "readiness_score": 25,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "AI Growth Labs operates in the SaaS sector at Early stage. The startup currently has 20 users and revenue of 500. Based on current traction and team strength, investor readiness score is 25/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:09:06.943243",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 50000,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 25,
+            "funding_raised": 3000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 50,
+        "output": {
+            "readiness_score": 50,
+            "checklist": [],
+            "key_risks": [],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 50000 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 50/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:13:22.127598",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 50000,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 25,
+            "funding_raised": 3000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 50,
+        "output": {
+            "readiness_score": 50,
+            "checklist": [],
+            "key_risks": [],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 50000 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 50/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:13:30.652462",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 50000,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 25,
+            "funding_raised": 3000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 50,
+        "output": {
+            "readiness_score": 50,
+            "checklist": [],
+            "key_risks": [],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 50000 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 50/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:13:40.662877",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 50000,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 25,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 50,
+        "output": {
+            "readiness_score": 50,
+            "checklist": [],
+            "key_risks": [],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 50000 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 50/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:13:51.840045",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 0,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 25,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 35,
+        "output": {
+            "readiness_score": 35,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 0 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 35/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:14:02.959156",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 7,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 25,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 35,
+        "output": {
+            "readiness_score": 35,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 7 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 35/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:14:05.856438",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 7,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 25,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 35,
+        "output": {
+            "readiness_score": 35,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 7 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 35/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:14:06.667444",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 7,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 25,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 35,
+        "output": {
+            "readiness_score": 35,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 7 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 35/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:14:06.895581",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 7,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 25,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 35,
+        "output": {
+            "readiness_score": 35,
+            "checklist": [
+                "Increase user acquisition"
+            ],
+            "key_risks": [
+                "Low market traction"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 7 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 35/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:14:11.643848",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 7,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 0,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 20,
+        "output": {
+            "readiness_score": 20,
+            "checklist": [
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 7 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 20/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:14:20.143179",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 7,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 1,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 20,
+        "output": {
+            "readiness_score": 20,
+            "checklist": [
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 7 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 20/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:14:22.635615",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 7,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 1,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 20,
+        "output": {
+            "readiness_score": 20,
+            "checklist": [
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 7 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 20/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:14:23.474925",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 7,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 1,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 20,
+        "output": {
+            "readiness_score": 20,
+            "checklist": [
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 7 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 20/100."
+        }
+    },
+    {
+        "timestamp": "2026-03-13T12:14:23.687351",
+        "input": {
+            "startup_name": "HealthAI",
+            "industry": "HealthTech",
+            "stage": "Series A",
+            "monthly_revenue": 150000,
+            "users": 7,
+            "problem_statement": "Hospitals lack AI tools to predict patient risks early.",
+            "solution": "AI system that predicts patient health risks using medical data.",
+            "traction": "N/A",
+            "team_size": 1,
+            "funding_raised": 5000000,
+            "target_market": "Hospitals and healthcare providers",
+            "business_model": "Enterprise SaaS licensing"
+        },
+        "base_score": 20,
+        "output": {
+            "readiness_score": 20,
+            "checklist": [
+                "Increase user acquisition",
+                "Build a stronger founding team"
+            ],
+            "key_risks": [
+                "Low market traction",
+                "Single founder dependency"
+            ],
+            "investor_summary": "HealthAI operates in the HealthTech sector at Series A stage. The startup currently has 7 users and revenue of 150000. Based on current traction and team strength, investor readiness score is 20/100."
+        }
     }
 ]

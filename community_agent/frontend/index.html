@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Community & Events Agent</title>
+    <style>
+        body { font-family: Arial; padding: 30px; text-align:center; }
+        input, button { padding:10px; margin:5px; width:300px; }
+        #output { margin-top:20px; border:1px solid #ccc; padding:15px; width:400px; margin-left:auto; margin-right:auto; }
+    </style>
+</head>
+<body>
+    <h1>Community & Events Agent (Demo)</h1>
+    <input type="text" id="userQuery" placeholder="Type your query here" />
+    <br>
+    <button onclick="getResponse()">Get Response</button>
+
+    <div id="output">Output will appear here...</div>
+
+    <script>
+        async function getResponse() {
+            let query = document.getElementById("userQuery").value;
+            let responseDiv = document.getElementById("output");
+            responseDiv.innerHTML = "Processing...";
+
+            try {
+                const res = await fetch('http://127.0.0.1:8000/community-events', {
+                    method: 'POST',
+                    headers: {'Content-Type':'application/json'},
+                    body: JSON.stringify({user_query: query})
+                });
+
+                const data = await res.json();
+                responseDiv.innerHTML = data.response_text;
+            } catch(err) {
+                responseDiv.innerHTML = "Error connecting to backend!";
+            }
+        }
+    </script>
+</body>
+</html>
